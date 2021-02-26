@@ -1,0 +1,10 @@
+{
+  "description": "An example of a backdoor kernel module for the CyberForce2020 CTF",
+  "title": "rootme",
+  "links": [
+    {
+      "title": "View Source",
+      "href": "https://gitlab.com/poerhiza/rootme"
+    }
+  ]
+}
