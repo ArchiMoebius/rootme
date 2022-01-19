@@ -1,4 +1,5 @@
 {
+  "branch": "master",
   "description": "An example of a backdoor kernel module for the CyberForce2020 CTF",
   "title": "rootme",
   "links": [
