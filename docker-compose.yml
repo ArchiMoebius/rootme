@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  lkm-rootme-privesc:
+    image: lkm-rootme-privesc-builder
+    container_name: lkm-rootme-privesc-builder
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        - KERNEL_VERSION=5.15.0-47-generic
+    volumes:
+      - "./bin/:/release:rw"
+      - "./src/:/src/:rw"
